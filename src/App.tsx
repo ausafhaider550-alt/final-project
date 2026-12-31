@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, MapPin, MessageCircle, Phone, ShoppingBag, X } from 'lucide-react';
+import { ArrowRight, ExternalLink, MapPin, MessageCircle, Phone, ShoppingBag, User, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import AboutSection from './components/AboutSection';
 import CatalogSection from './components/CatalogSection';
@@ -326,6 +326,10 @@ export default function App() {
                     </p>
 
                     <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#0E3A8A] font-semibold">
+                      <span className="inline-flex items-center gap-1.5">
+                        <User className="w-4 h-4 shrink-0" aria-hidden="true" />
+                        Distributor: {BUSINESS_INFO.distributorName}
+                      </span>
                       <span className="inline-flex items-center gap-1.5">
                         <MapPin className="w-4 h-4 shrink-0" aria-hidden="true" />
                         {BUSINESS_INFO.location}

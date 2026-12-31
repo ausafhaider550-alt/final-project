@@ -1,4 +1,4 @@
-import { CheckCircle2, Clock, MapPin, MessageCircle, Phone, Send } from 'lucide-react';
+import { CheckCircle2, Clock, MapPin, MessageCircle, Phone, Send, User } from 'lucide-react';
 import { useState, type FormEvent } from 'react';
 import { buildWhatsAppUrl, BUSINESS_INFO } from '../data/lubricants';
 import { isValidPhone, sanitizePhone, sanitizeText } from '../utils/security';
@@ -91,6 +91,14 @@ export default function ContactSection() {
 
             <div className="space-y-4 text-sm border-t border-white/15 pt-6">
               <div className="flex items-start gap-3">
+                <User className="w-5 h-5 text-[#FFDD00] shrink-0 mt-0.5" aria-hidden="true" />
+                <div className="min-w-0">
+                  <p className="font-semibold text-white">Distributor</p>
+                  <p className="text-[#FFDD00] font-semibold">{BUSINESS_INFO.distributorName}</p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-[#FFDD00] shrink-0 mt-0.5" aria-hidden="true" />
                 <div className="min-w-0">
                   <p className="font-semibold text-white">Phone &amp; WhatsApp</p>
@@ -126,6 +134,10 @@ export default function ContactSection() {
                 </div>
               </div>
             </div>
+
+            <p className="text-xs text-white/65 border-t border-white/10 pt-4">
+              Developed by <strong className="text-white">{BUSINESS_INFO.developerName}</strong>
+            </p>
 
             <div className="pt-2 space-y-2.5">
               <a

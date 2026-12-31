@@ -1,4 +1,4 @@
-import { ExternalLink, MapPin, Phone } from 'lucide-react';
+import { ExternalLink, MapPin, Phone, User } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/lubricants';
 import { getSafeExternalUrl } from '../utils/security';
 import type { PageView } from './Navbar';
@@ -28,7 +28,14 @@ export default function Footer({ onNavigate }: FooterProps) {
               Local supplier of verified Goodyear Lubricants products for passenger cars,
               motorcycles, agricultural tractors, diesel fleets, gear systems, and hydraulics.
             </p>
-            <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#FFDD00]">
+            <p className="mt-3 text-xs text-white/85 inline-flex items-center gap-1.5">
+              <User className="w-3.5 h-3.5 text-[#FFDD00] shrink-0" aria-hidden="true" />
+              <span>
+                Distributor:{' '}
+                <strong className="text-white">{BUSINESS_INFO.distributorName}</strong>
+              </span>
+            </p>
+            <div className="mt-2.5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#FFDD00]">
               <span className="inline-flex items-center gap-1.5">
                 <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                 {BUSINESS_INFO.location}
@@ -118,9 +125,14 @@ export default function Footer({ onNavigate }: FooterProps) {
             Company, used under license by Alonsa Electric Gulf FZCO for the regional product line
             documented here.
           </p>
-          <p className="sm:whitespace-nowrap shrink-0">
-            © {new Date().getFullYear()} {BUSINESS_INFO.name}
-          </p>
+          <div className="sm:text-right shrink-0 space-y-1">
+            <p className="sm:whitespace-nowrap text-white/75">
+              © {new Date().getFullYear()} {BUSINESS_INFO.name}
+            </p>
+            <p className="sm:whitespace-nowrap text-white/70">
+              Developed by <strong className="text-[#FFDD00]">{BUSINESS_INFO.developerName}</strong>
+            </p>
+          </div>
         </div>
       </div>
     </footer>

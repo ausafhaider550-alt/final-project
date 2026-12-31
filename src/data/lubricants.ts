@@ -93,6 +93,8 @@ export const BUSINESS_INFO = {
   name: 'Bukhari Tractors Official',
   shortName: 'Bukhari Tractors',
   brandPartner: 'Goodyear Lubricants',
+  distributorName: 'Syed Muhammad Yousaf Bukhari',
+  developerName: 'Syed Muhammad Ausaf Haider',
   location: 'Basirpur, District Okara, Pakistan',
   cityRegion: 'Punjab, Pakistan',
   displayPhone: '0345-4478072',

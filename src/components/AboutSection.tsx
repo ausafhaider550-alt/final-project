@@ -1,4 +1,4 @@
-import { ArrowRight, ExternalLink, Info, MapPin, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Code2, ExternalLink, Info, MapPin, ShieldCheck, User } from 'lucide-react';
 import { BUSINESS_INFO, OFFICIAL_REFERENCES } from '../data/lubricants';
 import { getSafeExternalUrl } from '../utils/security';
 import type { PageView } from './Navbar';
@@ -246,6 +246,23 @@ export default function AboutSection({ onNavigate }: AboutSectionProps) {
               dependable customer service for everyday motorists, farmers, workshops, and fleet
               owners.
             </p>
+
+            <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3 text-sm text-[#071636]">
+              <div className="inline-flex items-center gap-2">
+                <User className="w-4 h-4 text-[#0E3A8A] shrink-0" aria-hidden="true" />
+                <span>
+                  Distributor:{' '}
+                  <strong className="text-[#0E3A8A]">{BUSINESS_INFO.distributorName}</strong>
+                </span>
+              </div>
+              <div className="inline-flex items-center gap-2">
+                <Code2 className="w-4 h-4 text-[#0E3A8A] shrink-0" aria-hidden="true" />
+                <span>
+                  Developer:{' '}
+                  <strong className="text-[#071636]">{BUSINESS_INFO.developerName}</strong>
+                </span>
+              </div>
+            </div>
           </div>
 
           <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
