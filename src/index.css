@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  /* Strict Brand Palette: Royal Blue, Goodyear Yellow, White */
+  --color-royal-950: #05112b;
+  --color-royal-900: #071636;
+  --color-royal-800: #0b2559;
+  --color-royal-700: #0e3a8a;
+  --color-royal-600: #1449a8;
+  --color-royal-500: #1d4ed8;
+  --color-royal-100: #e5edfc;
+  --color-royal-50: #f2f6ff;
+
+  --color-gy-yellow: #ffdd00;
+  --color-gy-gold: #f5c800;
+  --color-gy-deep: #d9ac00;
+  --color-gy-soft: #fff8cc;
+
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-royal-900);
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes gy-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-gy-fade-up {
+  animation: gy-fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-gy-fade-up-delay-1 {
+  animation: gy-fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.animate-gy-fade-up-delay-2 {
+  animation: gy-fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+}
+
+.animate-gy-fade-up-delay-3 {
+  animation: gy-fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-gy-fade-up,
+  .animate-gy-fade-up-delay-1,
+  .animate-gy-fade-up-delay-2,
+  .animate-gy-fade-up-delay-3 {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Bukhari Tractors Official — Goodyear Lubricants",
+  "description": "Authentic Goodyear Lubricants range supplied by Bukhari Tractors Official in Basirpur, District Okara, Pakistan. Car, motorcycle, tractor, diesel, gear, and hydraulic oils in verified grades including 20W-50, 10W-40, 15W-40, and 5W-30.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
